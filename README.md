@@ -49,6 +49,9 @@ Ontology_Research/
 ├── requirements.txt          # 依赖包列表
 └── software_engineering.db   # SQLite演示数据库
 ```
+## 构建效果
+<img width="721" height="634" alt="1" src="https://github.com/user-attachments/assets/3e39b8eb-a819-4b30-862f-9e3d12fe6670" />
+
 
 ## 🚀 快速开始
 
